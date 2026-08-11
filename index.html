@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marjia Islam | Gamified Portfolio</title>
+    <meta name="description" content="Marjia Islam — CSE undergrad at United International University. A gamified pixel portfolio covering software quality assurance, full-stack development, and bioinformatics research.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Doto:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============ CURSOR SPARKLE LAYER ============ -->
+    <div class="magic-cursor" aria-hidden="true"></div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav class="navigation" id="nav">
+        <div class="nav-container">
+            <a class="signature-name" href="#quest">
+                <span class="sig-mark">✦</span>
+                <span class="sig-text">MARJIA<b>.</b>ISLAM</span>
+            </a>
+
+            <div class="nav-tabs desktop-nav">
+                <a class="nav-tab active" href="#quest" data-nav="quest">Quest</a>
+                <a class="nav-tab" href="#about" data-nav="about">About</a>
+                <a class="nav-tab" href="#skills" data-nav="skills">Skills</a>
+                <a class="nav-tab nav-tab-locked" href="#projects" data-nav="projects" id="nav-projects">
+                    Projects <i class="fa-solid fa-lock nav-lock" aria-hidden="true"></i>
+                </a>
+                <a class="nav-tab" href="#journey" data-nav="journey">Journey</a>
+                <a class="nav-tab" href="#contact" data-nav="contact">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="theme-toggle-track">
+                        <span class="theme-toggle-thumb"><i class="fa-solid fa-moon"></i></span>
+                    </span>
+                </button>
+                <button type="button" class="mobile-menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-menu" id="mobile-menu">
+            <a class="mobile-nav-tab" href="#quest">01 · Quest</a>
+            <a class="mobile-nav-tab" href="#about">02 · About</a>
+            <a class="mobile-nav-tab" href="#skills">03 · Skills</a>
+            <a class="mobile-nav-tab" href="#projects">04 · Projects</a>
+            <a class="mobile-nav-tab" href="#journey">05 · Journey</a>
+            <a class="mobile-nav-tab" href="#contact">06 · Contact</a>
+        </div>
+    </nav>
+
+    <!-- ============ 01 · INTERACTIVE QUEST LANDING ============ -->
+    <section class="pixel-game" id="quest">
+        <div class="pixel-game-inner">
+
+            <header class="pixel-game-header">
+                <div class="pixel-hud">
+                    <span class="pixel-hud-chip"><i class="fa-solid fa-circle live-dot"></i> SYSTEM READY</span>
+                    <span class="pixel-hud-chip">MARJIA'S WORKSHOP</span>
+                    <span class="pixel-hud-chip">XP <b id="xp-value">0</b>/300</span>
+                </div>
+                <button type="button" class="pixel-reset-button" id="reset-quest">RESET</button>
+            </header>
+
+            <div class="pixel-game-layout">
+
+                <!-- LEFT: quest brief -->
+                <section class="pixel-quest-panel">
+                    <span class="pixel-panel-label">WORKSHOP QUEST // 01</span>
+
+                    <h1>Build reliable<span> software.</span></h1>
+
+                    <p class="pixel-quest-intro">
+                        I'm <b>Marjia Islam</b>, a final-year CSE undergrad at United International University.
+                        Return <b>QUALITY</b>, <b>CODE</b> and <b>DATA</b> to their stations.
+                        Quality keeps it trustworthy. Code makes it real. Data makes it meaningful.
+                    </p>
+
+                    <div class="pixel-quest-status" aria-live="polite">
+                        <span id="progress-message">RETURN EACH ARTIFACT TO ITS MATCHING STATION</span>
+                        <div class="pixel-progress-dots" aria-hidden="true">
+                            <i data-dot="quality"></i><i data-dot="code"></i><i data-dot="data"></i>
+                        </div>
+                    </div>
+
+                    <div class="pixel-familiar-message">
+                        <span class="pixel-familiar-avatar" aria-hidden="true">
+                            <svg viewBox="0 0 32 32" role="img">
+                                <rect x="9" y="5" width="14" height="12" class="fx-a"/>
+                                <rect x="7" y="8" width="2" height="7" class="fx-a"/>
+                                <rect x="23" y="8" width="2" height="7" class="fx-a"/>
+                                <rect x="12" y="9" width="3" height="3" class="fx-eye"/>
+                                <rect x="17" y="9" width="3" height="3" class="fx-eye"/>
+                                <rect x="14" y="13" width="4" height="2" class="fx-b"/>
+                                <rect x="10" y="17" width="12" height="9" class="fx-b"/>
+                                <rect x="8" y="20" width="2" height="4" class="fx-b"/>
+                                <rect x="22" y="20" width="2" height="4" class="fx-b"/>
+                            </svg>
+                        </span>
+                        <p>
+                            The lab assistant says: drag an artifact — or click it, then choose its
+                            matching station to unlock the story behind it.
+                        </p>
+                    </div>
+
+                    <button type="button" class="pixel-project-button" id="portal-button">
+                        GATHER 300 MORE XP
+                    </button>
+
+                    <div class="pixel-quest-links">
+                        <a href="https://github.com/MarjiaIslam" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="https://www.linkedin.com/in/marjiaislam3035" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                        <a href="https://drive.google.com/file/d/1iXi_piYydv1A7tkwCexlqVB9aexzx2pS/view?usp=sharing" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-lines"></i> CV</a>
+                    </div>
+                </section>
+
+                <!-- CENTER: game window -->
+                <section class="pixel-game-window">
+                    <div class="pixel-window-topbar">
+                        <span>WORKSHOP.MAP</span>
+                        <span>DRAG MODE: ON</span>
+                    </div>
+
+                    <div class="pixel-stage" id="stage" aria-label="Interactive pixel workshop portfolio game">
+                        <div class="pixel-scene-light" aria-hidden="true"></div>
+
+                        <div class="pixel-sky" aria-hidden="true">
+                            <i class="pixel-cloud pixel-cloud-one"></i>
+                            <i class="pixel-cloud pixel-cloud-two"></i>
+                            <i class="pixel-sun"></i>
+                        </div>
+
+                        <div class="pixel-background-city" aria-hidden="true">
+                            <i></i><i></i><i></i><i></i><i></i>
+                        </div>
+
+                        <!-- Main shop -->
+                        <div class="pixel-main-shop" aria-hidden="true">
+                            <span class="pixel-main-shop__roof"></span>
+                            <span class="pixel-main-shop__body">
+                                <span class="pixel-main-shop__sign">
+                                    <small>MARJIA'S</small>
+                                    <strong>DEV WORKSHOP</strong>
+                                    <small>QUALITY · CODE · DATA</small>
+                                </span>
+                                <span class="pixel-main-shop__window pixel-main-shop__window--left"></span>
+                                <span class="pixel-main-shop__window pixel-main-shop__window--right"></span>
+                                <span class="pixel-main-shop__door"></span>
+                                <span class="pixel-main-shop__shelf"></span>
+                            </span>
+                        </div>
+
+                        <i class="pixel-lantern pixel-lantern-left" aria-hidden="true"></i>
+                        <i class="pixel-lantern pixel-lantern-right" aria-hidden="true"></i>
+
+                        <div class="pixel-sparkles" aria-hidden="true">
+                            <i></i><i></i><i></i><i></i><i></i><i></i>
+                        </div>
+
+                        <div class="pixel-ground" aria-hidden="true">
+                            <i class="pixel-grass pixel-grass-one"></i>
+                            <i class="pixel-grass pixel-grass-two"></i>
+                            <i class="pixel-flower-bed"></i>
+                        </div>
+                        <div class="pixel-ground-depth" aria-hidden="true"></div>
+
+                        <!-- Stations (drop targets) -->
+                        <button type="button" class="pixel-station pixel-station-quality" data-home="quality"
+                                aria-label="QA Lab station. Drop the bug lens here.">
+                            <span class="pixel-home-roof" aria-hidden="true"></span>
+                            <span class="pixel-home-body">
+                                <span class="pixel-home-window"></span>
+                                <span class="pixel-home-door"></span>
+                                <span class="pixel-home-decoration"></span>
+                            </span>
+                            <strong>QA LAB</strong>
+                            <small>RETURN HERE</small>
+                        </button>
+
+                        <button type="button" class="pixel-station pixel-station-code" data-home="code"
+                                aria-label="Dev Studio station. Drop the code screen here.">
+                            <span class="pixel-home-roof" aria-hidden="true"></span>
+                            <span class="pixel-home-body">
+                                <span class="pixel-home-window"></span>
+                                <span class="pixel-home-door"></span>
+                                <span class="pixel-home-decoration"></span>
+                            </span>
+                            <strong>DEV STUDIO</strong>
+                            <small>RETURN HERE</small>
+                        </button>
+
+                        <button type="button" class="pixel-station pixel-station-data" data-home="data"
+                                aria-label="Bio Lab station. Drop the DNA helix here.">
+                            <span class="pixel-home-roof" aria-hidden="true"></span>
+                            <span class="pixel-home-body">
+                                <span class="pixel-home-window"></span>
+                                <span class="pixel-home-door"></span>
+                                <span class="pixel-home-decoration"></span>
+                            </span>
+                            <strong>BIO LAB</strong>
+                            <small>RETURN HERE</small>
+                        </button>
+
+                        <!-- Draggable artifacts -->
+                        <button type="button" class="pixel-artifact" data-artifact="quality"
+                                aria-label="Bug lens, quality assurance artifact">
+                            <span class="pixel-artifact-art" aria-hidden="true">
+                                <svg viewBox="0 0 32 32" role="img">
+                                    <rect x="6" y="5" width="14" height="2" class="fx-line"/>
+                                    <rect x="4" y="7" width="2" height="10" class="fx-line"/>
+                                    <rect x="20" y="7" width="2" height="10" class="fx-line"/>
+                                    <rect x="6" y="17" width="14" height="2" class="fx-line"/>
+                                    <rect x="6" y="7" width="14" height="10" class="fx-glass"/>
+                                    <rect x="11" y="10" width="4" height="4" class="fx-bug"/>
+                                    <rect x="9" y="11" width="2" height="2" class="fx-bug"/>
+                                    <rect x="15" y="11" width="2" height="2" class="fx-bug"/>
+                                    <rect x="20" y="19" width="3" height="3" class="fx-line"/>
+                                    <rect x="22" y="22" width="3" height="5" class="fx-line"/>
+                                </svg>
+                            </span>
+                            <strong>QUALITY</strong>
+                            <small>DRAG ME</small>
+                        </button>
+
+                        <button type="button" class="pixel-artifact" data-artifact="code"
+                                aria-label="Code screen, development artifact">
+                            <span class="pixel-artifact-art" aria-hidden="true">
+                                <svg viewBox="0 0 32 32" role="img">
+                                    <rect x="4" y="6" width="24" height="16" class="fx-line"/>
+                                    <rect x="6" y="8" width="20" height="12" class="fx-glass"/>
+                                    <rect x="9" y="12" width="2" height="2" class="fx-bug"/>
+                                    <rect x="7" y="14" width="2" height="2" class="fx-bug"/>
+                                    <rect x="9" y="16" width="2" height="2" class="fx-bug"/>
+                                    <rect x="21" y="12" width="2" height="2" class="fx-bug"/>
+                                    <rect x="23" y="14" width="2" height="2" class="fx-bug"/>
+                                    <rect x="21" y="16" width="2" height="2" class="fx-bug"/>
+                                    <rect x="14" y="11" width="2" height="2" class="fx-accent"/>
+                                    <rect x="15" y="13" width="2" height="2" class="fx-accent"/>
+                                    <rect x="16" y="15" width="2" height="2" class="fx-accent"/>
+                                    <rect x="12" y="23" width="8" height="2" class="fx-line"/>
+                                    <rect x="8" y="25" width="16" height="2" class="fx-line"/>
+                                </svg>
+                            </span>
+                            <strong>CODE</strong>
+                            <small>DRAG ME</small>
+                        </button>
+
+                        <button type="button" class="pixel-artifact" data-artifact="data"
+                                aria-label="DNA helix, data and bioinformatics artifact">
+                            <span class="pixel-artifact-art" aria-hidden="true">
+                                <svg viewBox="0 0 32 32" role="img">
+                                    <rect x="8" y="4" width="16" height="2" class="fx-line"/>
+                                    <rect x="8" y="26" width="16" height="2" class="fx-line"/>
+                                    <rect x="10" y="7" width="2" height="3" class="fx-line"/>
+                                    <rect x="20" y="7" width="2" height="3" class="fx-line"/>
+                                    <rect x="12" y="10" width="2" height="3" class="fx-line"/>
+                                    <rect x="18" y="10" width="2" height="3" class="fx-line"/>
+                                    <rect x="14" y="13" width="4" height="3" class="fx-line"/>
+                                    <rect x="12" y="16" width="2" height="3" class="fx-line"/>
+                                    <rect x="18" y="16" width="2" height="3" class="fx-line"/>
+                                    <rect x="10" y="19" width="2" height="3" class="fx-line"/>
+                                    <rect x="20" y="19" width="2" height="3" class="fx-line"/>
+                                    <rect x="12" y="8" width="8" height="2" class="fx-accent"/>
+                                    <rect x="13" y="20" width="8" height="2" class="fx-accent"/>
+                                    <rect x="14" y="11" width="5" height="2" class="fx-bug"/>
+                                    <rect x="13" y="17" width="6" height="2" class="fx-bug"/>
+                                </svg>
+                            </span>
+                            <strong>DATA</strong>
+                            <small>DRAG ME</small>
+                        </button>
+
+                        <div class="pixel-reward-popup" id="reward-popup" aria-live="polite" hidden>
+                            <strong>+100 XP</strong>
+                            <span id="reward-text"></span>
+                        </div>
+                    </div>
+
+                    <div class="pixel-window-bottombar">
+                        <span id="holding-label">SELECT OBJECT</span>
+                        <span id="reading-label">NO ARTIFACT SELECTED</span>
+                    </div>
+                </section>
+
+                <!-- RIGHT: details panel -->
+                <aside class="pixel-details-panel" aria-live="polite">
+                    <div class="pixel-details-header">
+                        <span>ARTIFACT_INFO.TXT</span>
+                        <span id="detail-number">--</span>
+                    </div>
+                    <div id="detail-body">
+                        <div class="pixel-empty-details">
+                            <span aria-hidden="true">?</span>
+                            <h2>Choose an artifact</h2>
+                            <p>Its tools and the story behind it will appear here.</p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ 02 · CASSETTE ABOUT ============ -->
+    <section class="section cassette-about" id="about">
+        <div class="container">
+            <header class="section-heading">
+                <span class="section-eyebrow">SIDE A // 02</span>
+                <h2 class="section-title">About Me</h2>
+                <p class="section-sub">Press play to read the tape.</p>
+            </header>
+
+            <div class="cassette-shell">
+                <div class="cassette-player">
+                    <div class="cassette-topbar">
+                        <span>ABOUT_MARJIA.TAPE</span>
+                        <span class="cassette-time" id="cassette-time">00:00</span>
+                    </div>
+
+                    <div class="cassette-slot">
+                        <div class="cassette-tape" id="cassette-tape">
+                            <span class="tape-label">MARJIA ISLAM — SIDE A</span>
+                            <span class="tape-reel tape-reel-left"><i></i></span>
+                            <span class="tape-reel tape-reel-right"><i></i></span>
+                            <span class="tape-window"></span>
+                        </div>
+                    </div>
+
+                    <div class="cassette-display">
+                        <div class="cassette-display-title">
+                            <span class="cassette-dot" id="cassette-dot"></span>
+                            <span id="cassette-track">TRACK 01 — WHO I AM</span>
+                        </div>
+
+                        <div class="cassette-lyrics" id="cassette-lyrics">
+                            <p data-line>I'm studying Computer Science and Engineering at United International University, majoring in Data Science.</p>
+                            <p data-line>My interests live at the intersection of Software Quality Assurance, Artificial Intelligence, and bioinformatics.</p>
+                            <p data-line>I'm writing my undergraduate thesis in bioinformatics — exploring how computational methods can analyse biological data.</p>
+                            <p data-line>I build full-stack systems with React, Spring Boot and MySQL, and IoT systems with Arduino, ESP32, ESP8266 and Raspberry Pi.</p>
+                            <p data-line>Through academic projects I've grown in problem solving, system design, software development and testing methodologies.</p>
+                            <p data-line>As I get ready to graduate, I'm exploring roles in both industry and research where I can contribute and keep learning.</p>
+                        </div>
+
+                        <div class="cassette-transport">
+                            <button type="button" class="cassette-btn" id="cassette-prev" aria-label="Previous line"><i class="fa-solid fa-backward-step"></i></button>
+                            <button type="button" class="cassette-btn cassette-btn-play" id="cassette-play" aria-label="Play tape"><i class="fa-solid fa-play"></i></button>
+                            <button type="button" class="cassette-btn" id="cassette-next" aria-label="Next line"><i class="fa-solid fa-forward-step"></i></button>
+                            <div class="cassette-equalizer" id="cassette-eq" aria-hidden="true">
+                                <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cassette-side">
+                    <article class="pixel-card cassette-id-card">
+                        <span class="pixel-card-label">PLAYER_CARD</span>
+                        <div class="id-avatar" aria-hidden="true">
+                            <svg viewBox="0 0 32 32" role="img">
+                                <rect x="10" y="6" width="12" height="10" class="fx-a"/>
+                                <rect x="8" y="9" width="2" height="6" class="fx-a"/>
+                                <rect x="22" y="9" width="2" height="6" class="fx-a"/>
+                                <rect x="12" y="10" width="3" height="3" class="fx-eye"/>
+                                <rect x="17" y="10" width="3" height="3" class="fx-eye"/>
+                                <rect x="13" y="14" width="6" height="2" class="fx-b"/>
+                                <rect x="9" y="18" width="14" height="8" class="fx-b"/>
+                                <rect x="14" y="18" width="4" height="4" class="fx-a"/>
+                            </svg>
+                        </div>
+                        <h3>Marjia Islam</h3>
+                        <p class="id-role">CSE Undergrad @ UIU · SQA &amp; Bioinformatics</p>
+                        <ul class="id-stats">
+                            <li><span>LOCATION</span><b>Dhaka, Bangladesh</b></li>
+                            <li><span>MAJOR</span><b>Data Science</b></li>
+                            <li><span>CLASS OF</span><b>2026</b></li>
+                            <li><span>PROJECTS</span><b>08+</b></li>
+                        </ul>
+                        <span class="id-status"><i class="fa-solid fa-circle live-dot"></i> Open to internships, research &amp; teaching assistantships</span>
+                    </article>
+
+                    <div class="about-quest-grid">
+                        <article class="pixel-card">
+                            <span class="pixel-card-label">SIDE QUESTS</span>
+                            <h4>Currently Learning</h4>
+                            <ul class="pixel-list">
+                                <li>Software Quality Assurance methodologies</li>
+                                <li>Bioinformatics research techniques</li>
+                                <li>Machine Learning &amp; Deep Learning</li>
+                                <li>Spring Boot &amp; React ecosystem</li>
+                                <li>Python for data science</li>
+                                <li>UI/UX prototyping with Figma</li>
+                            </ul>
+                        </article>
+
+                        <article class="pixel-card">
+                            <span class="pixel-card-label">ACTIVE QUEST</span>
+                            <h4>Current Focus</h4>
+                            <ul class="pixel-list">
+                                <li>Bioinformatics Thesis (Ongoing)</li>
+                                <li>Exploring SQA Methodologies</li>
+                                <li>Learning AI/ML Applications</li>
+                                <li>Open to Internships &amp; Research Assistantships</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ 03 · SKILLS ORBIT + INVENTORY ============ -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <header class="section-heading">
+                <span class="section-eyebrow">INVENTORY // 03</span>
+                <h2 class="section-title">Skills</h2>
+                <p class="section-sub">Everything collected so far. Hover the orbit, or browse the inventory.</p>
+            </header>
+
+            <div class="skill-orbit" id="skill-orbit" aria-hidden="true">
+                <div class="orbit-core">
+                    <strong>MARJIA</strong>
+                    <span>SKILL CORE</span>
+                </div>
+                <div class="orbit-ring orbit-ring-1"></div>
+                <div class="orbit-ring orbit-ring-2"></div>
+                <div class="orbit-ring orbit-ring-3"></div>
+                <div class="orbit-items" id="orbit-items"></div>
+            </div>
+
+            <div class="skills-grid">
+                <article class="pixel-card skill-card">
+                    <span class="pixel-card-label">SLOT 01</span>
+                    <h4><i class="fa-solid fa-terminal"></i> Programming Languages</h4>
+                    <div class="chips">
+                        <span>C</span><span>C++</span><span>Python</span><span>Java</span><span>SQL</span>
+                        <span>TypeScript</span><span>PHP</span><span>HTML</span><span>CSS</span>
+                    </div>
+                </article>
+
+                <article class="pixel-card skill-card">
+                    <span class="pixel-card-label">SLOT 02</span>
+                    <h4><i class="fa-solid fa-layer-group"></i> Frameworks &amp; Libraries</h4>
+                    <div class="chips">
+                        <span>React</span><span>Spring Boot</span><span>NumPy</span><span>Pandas</span>
+                        <span>Matplotlib</span><span>Scikit-Learn</span><span>TensorFlow</span><span>PyTorch</span>
+                    </div>
+                </article>
+
+                <article class="pixel-card skill-card">
+                    <span class="pixel-card-label">SLOT 03</span>
+                    <h4><i class="fa-solid fa-toolbox"></i> Tools &amp; Platforms</h4>
+                    <div class="chips">
+                        <span>Git</span><span>GitHub</span><span>Jira</span><span>Figma</span><span>Miro</span>
+                        <span>LaTeX</span><span>MS Office</span><span>Cisco Packet Tracer</span>
+                        <span>Proteus Simulator</span><span>Logisim Simulator</span>
+                    </div>
+                </article>
+
+                <article class="pixel-card skill-card">
+                    <span class="pixel-card-label">SLOT 04</span>
+                    <h4><i class="fa-solid fa-microchip"></i> Hardware &amp; IoT</h4>
+                    <div class="chips">
+                        <span>Arduino Uno</span><span>ESP32</span><span>ESP8266</span><span>Raspberry Pi</span>
+                    </div>
+                </article>
+
+                <article class="pixel-card skill-card">
+                    <span class="pixel-card-label">SLOT 05</span>
+                    <h4><i class="fa-solid fa-brain"></i> Machine Learning</h4>
+                    <div class="chips">
+                        <span>Linear Regression</span><span>Logistic Regression</span><span>KNN</span>
+                        <span>Decision Tree</span><span>Random Forest</span><span>K-Means</span>
+                        <span>SVM</span><span>Naive Bayes</span>
+                    </div>
+                    <a class="pixel-link" href="https://github.com/MarjiaIslam/Machine-Learning" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i> View repository
+                    </a>
+                </article>
+
+                <article class="pixel-card skill-card">
+                    <span class="pixel-card-label">SLOT 06</span>
+                    <h4><i class="fa-solid fa-diagram-project"></i> Concepts</h4>
+                    <div class="chips">
+                        <span>Data Structures</span><span>Algorithms</span><span>Software Engineering</span>
+                        <span>SQA Concepts</span><span>REST APIs</span><span>Multithreading</span><span>Database Design</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ 04 · PROJECT FOLDERS ============ -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <header class="section-heading">
+                <span class="section-eyebrow">ARCHIVE // 04</span>
+                <h2 class="section-title">Projects</h2>
+                <p class="section-sub">Open a folder to read the case file.</p>
+            </header>
+
+            <div class="projects-locked-warning" id="projects-lock">
+                <i class="fa-solid fa-lock"></i>
+                <p>The archive is sealed. Finish the workshop quest above to unlock every folder.</p>
+                <a href="#quest">← Back to quest</a>
+            </div>
+
+            <div class="folders-grid" id="folders-grid"></div>
+        </div>
+    </section>
+
+    <!-- ============ 05 · JOURNEY ============ -->
+    <section class="section journey-section" id="journey">
+        <div class="container">
+            <header class="section-heading">
+                <span class="section-eyebrow">SAVE LOG // 05</span>
+                <h2 class="section-title">Journey</h2>
+                <p class="section-sub">Education, experience, and everything unlocked along the way.</p>
+            </header>
+
+            <div class="journey-columns">
+                <div class="journey-track">
+                    <h3 class="track-title"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+
+                    <article class="pixel-timeline-card">
+                        <span class="timeline-year">2022 — 2026</span>
+                        <h4>BSc in Computer Science and Engineering</h4>
+                        <p class="timeline-org">United International University</p>
+                        <p>Major: Data Science · Thesis: Bioinformatics Research</p>
+                    </article>
+
+                    <article class="pixel-timeline-card">
+                        <span class="timeline-year">2020</span>
+                        <h4>HSC (Science)</h4>
+                        <p class="timeline-org">Khilgaon Girls School and College</p>
+                        <p>GPA 5.00 / 5.00</p>
+                    </article>
+
+                    <article class="pixel-timeline-card">
+                        <span class="timeline-year">2018</span>
+                        <h4>SSC (Science)</h4>
+                        <p class="timeline-org">Khilgaon Girls School and College</p>
+                        <p>GPA 5.00 / 5.00</p>
+                    </article>
+                </div>
+
+                <div class="journey-track">
+                    <h3 class="track-title"><i class="fa-solid fa-briefcase"></i> Experience</h3>
+
+                    <article class="pixel-timeline-card">
+                        <span class="timeline-year">2017 — 2020</span>
+                        <h4>Private Academic Tutor</h4>
+                        <p class="timeline-org">Secondary-level students</p>
+                        <ul class="pixel-list">
+                            <li>Taught Mathematics, English, Physics, Chemistry and Biology.</li>
+                            <li>Built personalised lesson plans and practice materials.</li>
+                            <li>Helped students improve confidence and academic performance.</li>
+                            <li>Developed strong communication, adaptability and teaching skills.</li>
+                        </ul>
+                    </article>
+
+                    <h3 class="track-title"><i class="fa-solid fa-certificate"></i> Certifications &amp; Workshops</h3>
+
+                    <article class="pixel-timeline-card">
+                        <span class="timeline-year">ACHIEVEMENT</span>
+                        <h4>Grameenphone Academy</h4>
+                        <p class="timeline-org">Professional Development Courses</p>
+                        <div class="chips">
+                            <span>Smart CV</span><span>Art of Communication</span>
+                            <span>Corporate Presentation Skills</span><span>LinkedIn 101</span>
+                            <span>Interview Skills</span>
+                        </div>
+                        <a class="pixel-link" href="https://drive.google.com/drive/folders/15u1WPZ7Bbuoct_b2hWLukgOlwsyf-AUI?usp=drive_link" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-award"></i> View certificates
+                        </a>
+                    </article>
+
+                    <article class="pixel-timeline-card">
+                        <span class="timeline-year">ACHIEVEMENT</span>
+                        <h4>Fact-Checking &amp; Effective Use of Media</h4>
+                        <p class="timeline-org">Organised by UIU MSJ Department</p>
+                        <p>Focus: information verification and responsible media consumption.</p>
+                        <a class="pixel-link" href="https://drive.google.com/file/d/1pIIRd_bu0q9NacNZflKR7JiPjM0DKrQF/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-award"></i> View certificate
+                        </a>
+                    </article>
+                </div>
+            </div>
+
+            <div class="journey-extra">
+                <article class="pixel-card">
+                    <span class="pixel-card-label">TRAITS</span>
+                    <h4><i class="fa-solid fa-heart"></i> Interests</h4>
+                    <div class="chips">
+                        <span>Software Quality Assurance</span><span>Artificial Intelligence</span>
+                        <span>Machine Learning</span><span>Bioinformatics Research</span>
+                        <span>Human-Computer Interaction</span><span>Full-stack Development</span>
+                        <span>UI/UX Design</span><span>Teaching &amp; Mentorship</span>
+                    </div>
+                </article>
+
+                <article class="pixel-card">
+                    <span class="pixel-card-label">LOOT DROP</span>
+                    <h4><i class="fa-solid fa-book-open"></i> Handwritten Notes</h4>
+                    <p>
+                        A collection of my handwritten notes from CSE courses at UIU — programming,
+                        database systems, electronics and other core subjects. Simple notes from my own
+                        learning journey, shared in case they help fellow students.
+                    </p>
+                    <a class="pixel-link" href="https://drive.google.com/drive/folders/181SOqVTWkFZHqyalPLmb_-ICMFA46RTE?usp=sharing" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-folder-open"></i> View notes
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ 06 · CONTACT ============ -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <header class="section-heading">
+                <span class="section-eyebrow">FINAL SCREEN // 06</span>
+                <h2 class="section-title">Contact</h2>
+                <p class="section-sub">Let's connect for internships, research collaborations and opportunities.</p>
+            </header>
+
+            <div class="contact-grid">
+                <a class="contact-card" href="mailto:marjia3035@gmail.com">
+                    <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                    <strong>Email</strong>
+                    <span>marjia3035@gmail.com</span>
+                </a>
+                <a class="contact-card" href="tel:+8801711379663">
+                    <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+                    <strong>Phone</strong>
+                    <span>+880 1711 379663</span>
+                </a>
+                <a class="contact-card" href="https://github.com/MarjiaIslam" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-icon"><i class="fa-brands fa-github"></i></span>
+                    <strong>GitHub</strong>
+                    <span>github.com/MarjiaIslam</span>
+                </a>
+                <a class="contact-card" href="https://www.linkedin.com/in/marjiaislam3035" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-icon"><i class="fa-brands fa-linkedin"></i></span>
+                    <strong>LinkedIn</strong>
+                    <span>linkedin.com/in/marjiaislam3035</span>
+                </a>
+                <a class="contact-card" href="https://drive.google.com/file/d/1iXi_piYydv1A7tkwCexlqVB9aexzx2pS/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-icon"><i class="fa-solid fa-file-lines"></i></span>
+                    <strong>Curriculum Vitae</strong>
+                    <span>View / download CV</span>
+                </a>
+                <div class="contact-card contact-card-static">
+                    <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                    <strong>Location</strong>
+                    <span>Dhaka, Bangladesh</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="pixel-footer">
+        <div class="container footer-inner">
+            <p class="footer-main">MARJIA ISLAM · CSE UNDERGRAD @ UIU · SQA · AI · BIOINFORMATICS</p>
+            <p class="footer-sub" id="footer-time">GAME SAVED</p>
+        </div>
+    </footer>
+
+    <!-- ============ PROJECT MODAL ============ -->
+    <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <article class="project-window" id="project-window">
+            <header class="project-window-header">
+                <div>
+                    <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
+                    <span id="modal-filename">project.folder</span>
+                </div>
+                <button type="button" id="modal-close" aria-label="Close project folder"><i class="fa-solid fa-xmark"></i></button>
+            </header>
+
+            <div class="project-window-body">
+                <div class="project-preview">
+                    <div class="project-preview-grid" aria-hidden="true"></div>
+                    <span class="project-preview-folder" aria-hidden="true"><i></i><b></b></span>
+                    <span class="project-preview-label" id="modal-category">CATEGORY</span>
+                    <strong id="modal-preview-title">Title</strong>
+                    <small>Marjia's project archive</small>
+                </div>
+
+                <div class="project-information">
+                    <span class="project-information-label">PROJECT_INFO.TXT</span>
+                    <h3 id="modal-title">Title</h3>
+                    <p id="modal-description"></p>
+
+                    <div class="project-highlights">
+                        <span>HIGHLIGHTS</span>
+                        <ul id="modal-highlights"></ul>
+                    </div>
+
+                    <div class="project-tech">
+                        <span>TOOLS + STACK</span>
+                        <div id="modal-tech"></div>
+                    </div>
+
+                    <div class="project-actions" id="modal-actions"></div>
+                </div>
+            </div>
+
+            <footer class="project-window-footer">
+                <span id="modal-filecount">4 files</span>
+                <span>MARJIA'S PROJECT ARCHIVE</span>
+            </footer>
+        </article>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
