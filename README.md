@@ -1,5 +1,7 @@
 # Marjia Islam — Gamified Pixel Portfolio
 
+Live site: <https://marjiaislam.netlify.app/>
+
 A personal portfolio built as a small game. Visitors return three artifacts —
 **QUALITY**, **CODE** and **DATA** — to their matching stations in a pixel-art workshop,
 earn XP, and unlock a project archive of folders they can open and read.
@@ -13,7 +15,7 @@ Built with plain HTML, CSS and JavaScript. No build step, no dependencies to ins
 | **01 · Quest** | Drag-and-drop pixel game. Each artifact returned unlocks a panel about that side of my work and awards 100 XP. |
 | **02 · About** | Cassette-player interface. Press play and the tape walks through my story line by line. |
 | **03 · Skills** | An orbiting skill ring plus a six-slot inventory of languages, frameworks, tools, hardware, ML and concepts. |
-| **04 · Projects** | Eight project folders. Click one to open a case-file window with highlights, stack and links. |
+| **04 · Projects** | Eight project folders. Click one to open a case-file window with the course it came from, highlights, stack and links. |
 | **05 · Journey** | Education, experience, certifications, interests and shared study notes. |
 | **06 · Contact** | Email, phone, GitHub, LinkedIn, CV and location. |
 
@@ -57,7 +59,7 @@ No build step is required.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/MarjiaIslam/MyPortfolio.git
+   git clone https://github.com/MarjiaIslam/MyPortfolio_V2.git
    ```
 
 2. Open `index.html` in a browser.
@@ -82,8 +84,10 @@ original artwork and my own content, following its layout, palette and game mech
 ## Contact
 
 - Email: marjia3035@gmail.com
+- Phone: +880 1711 379663
 - GitHub: https://github.com/MarjiaIslam
 - LinkedIn: https://www.linkedin.com/in/marjiaislam3035
+- Portfolio: https://marjiaislam.netlify.app/
 
 ## License
 

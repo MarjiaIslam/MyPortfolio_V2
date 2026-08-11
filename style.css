@@ -1757,6 +1757,17 @@ img, svg { max-width: 100%; }
 .project-information h3 { font-family: var(--font-dotted); font-size: clamp(1.35rem, 3vw, 1.9rem); color: var(--deep); line-height: 1.12; }
 .project-information > p { font-size: 0.82rem; color: var(--muted); line-height: 1.7; }
 
+.project-information > p.project-course {
+    font-family: var(--font-code);
+    font-size: 0.58rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--purple);
+    margin-top: -0.3rem;
+}
+
+.project-information > p.project-course[hidden] { display: none; }
+
 .project-highlights > span,
 .project-tech > span {
     display: block;

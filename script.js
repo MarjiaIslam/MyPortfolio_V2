@@ -450,112 +450,124 @@
             id: "medimind",
             title: "MediMind — Digital Health Companion",
             category: "FULL-STACK",
+            course: "Advanced OOP Lab",
             shortLabel: "health",
             colour: "var(--accent-quality)",
             fileCount: "4 files",
             description:
-                "A full-stack health management system with medicine tracking, nutrition planning, mood journaling, hydration tracking and gamified wellness features.",
+                "A comprehensive full-stack health management platform built with Java Spring Boot and React TypeScript, covering medicine tracking, allergy-aware meal planning, mood journaling, hydration tracking and a gamified wellness system.",
             highlights: [
-                "Medicine reminders and tracking",
-                "Nutrition planning around health conditions",
-                "Mood journaling system",
-                "Hydration tracking and achievements"
+                "Smart medicine tracking with cron-scheduled reminders and browser notifications",
+                "Allergy-aware meal planning with automatic BMI and calorie recommendations",
+                "REST APIs for every CRUD flow, with thread-pooled asynchronous scheduling",
+                "Gamified streak rewards, achievement badges and secure email verification"
             ],
-            tech: ["Spring Boot", "React", "TypeScript", "MySQL"],
+            tech: ["Java", "Spring Boot", "React", "TypeScript", "MySQL", "REST APIs"],
             links: [{ label: "View code", icon: "fa-brands fa-github", url: "https://github.com/MarjiaIslam/MediMind" }]
         },
         {
             id: "wall-e",
             title: "WALL-E — Rover Monitoring System",
             category: "IOT",
+            course: "Microprocessor & Micro-controllers Lab",
             shortLabel: "iot",
             colour: "var(--accent-code)",
             fileCount: "4 files",
             description:
-                "An IoT-based environmental monitoring system that collects real-time sensor data and displays it in a web dashboard.",
+                "A web-based environmental monitoring system for a prototype rover in hazardous environments, streaming live sensor readings from Arduino and ESP8266 into a web dashboard.",
             highlights: [
-                "Real-time sensor data monitoring",
-                "Environmental condition tracking",
-                "Web-based visualisation dashboard",
-                "Multiple gas sensors integrated"
+                "Real-time temperature, humidity and gas sensing (MQ2, MQ135, MQ7, MQ8)",
+                "Python data acquisition script built on the PySerial library",
+                "Responsive PHP + MySQL dashboard with automatic data refresh",
+                "Historical data viewing for every logged reading"
             ],
-            tech: ["Arduino", "Python", "PHP", "MySQL"],
+            tech: ["Arduino", "ESP8266", "Python", "PySerial", "PHP", "MySQL"],
             links: [
                 { label: "View code", icon: "fa-brands fa-github", url: "https://github.com/MarjiaIslam/WALL-E" },
-                { label: "Watch demo", icon: "fa-solid fa-play", url: "https://drive.google.com/file/d/1htmF_pccXf3SHI4lxRd6EhUVjWumbeRv/view" }
+                { label: "Watch demo", icon: "fa-solid fa-play", url: "https://drive.google.com/file/d/1htmF_pccXf3SHI4lxRd6EhUVjWumbeRv/view?usp=sharing" }
             ]
         },
         {
             id: "crimesync",
             title: "CrimeSync — Crime Reporting System",
             category: "WEB APP",
+            course: "Database Management System Lab",
             shortLabel: "civic",
             colour: "var(--accent-data)",
             fileCount: "4 files",
             description:
-                "A role-based web application for reporting and managing crime cases across citizens, officers and administrators.",
+                "A secure crime reporting and analysis platform with role-based access control for citizens, officers and administrators, built around a carefully designed relational schema.",
             highlights: [
-                "Authentication and role-based access",
-                "Evidence upload support",
-                "Case status tracking",
-                "Admin control panel"
+                "Role-based access for three user types: citizens, officers and admins",
+                "Structured crime reports with image-based evidence upload",
+                "Case management portal with Pending / In Progress / Solved statuses",
+                "Admin panel for user management and system oversight"
             ],
-            tech: ["PHP", "MySQL", "HTML", "CSS"],
+            tech: ["PHP", "MySQL", "HTML", "CSS", "Database Design"],
             links: [{ label: "Watch demo", icon: "fa-brands fa-youtube", url: "https://youtu.be/0z_dPx2PnJc" }]
         },
         {
             id: "htc-223",
             title: "Hydro Trash Collector (HTC-223)",
             category: "EMBEDDED",
+            course: "Electronics Lab",
             shortLabel: "embedded",
             colour: "var(--mint)",
             fileCount: "4 files",
             description:
-                "An automated IoT system that collects floating waste from water bodies using sensors, a conveyor mechanism and notification alerts.",
+                "An automated water-cleaning system that collects floating debris from water bodies, transports it to a collection bin and alerts a smartphone when the bin reaches capacity.",
             highlights: [
                 "Ultrasonic sensor-based trash detection",
-                "Conveyor belt waste collection",
-                "IR sensor for bin capacity monitoring",
-                "WiFi notifications via ESP8266"
+                "DC gear motor driving a conveyor belt collection mechanism",
+                "Infrared fill-level monitoring with LED and buzzer alerts",
+                "ESP8266 maintenance notifications, powered by a 12V battery"
             ],
-            tech: ["Arduino", "ESP8266", "Embedded Systems"],
+            tech: ["Arduino", "ESP8266", "Embedded Systems", "LaTeX"],
             links: [{ label: "Read documentation", icon: "fa-solid fa-file-lines", url: "https://www.overleaf.com/read/jtrvcrypbrgb#ae246e" }]
         },
         {
             id: "shastho-shurokkha",
             title: "Shastho Shurokkha — Healthcare Prototype",
             category: "UI / UX",
+            course: "System Analysis and Design Lab",
             shortLabel: "design",
             colour: "var(--gold)",
             fileCount: "4 files",
             description:
-                "A Figma-based UI/UX prototype for a unified healthcare platform covering appointments, blood donation, emergency requests and hospital services.",
+                "A team-designed unified healthcare platform tackling fragmentation in Bangladesh's healthcare infrastructure, delivered as high-fidelity Figma prototypes with a detailed Software Requirements Specification.",
             highlights: [
-                "Appointment booking flow",
-                "Blood donation and emergency request flows",
-                "Hospital and ambulance services",
-                "Multi-role user interface prototype"
+                "Vaccination tracking and blood donation request flows",
+                "Doctor appointment booking and hospital bed reservations",
+                "Ambulance coordination and emergency guest access",
+                "High-fidelity interactive prototypes plus a full SRS document"
             ],
-            tech: ["Figma", "UI/UX Design", "SRS Documentation"],
-            links: [{ label: "View prototype", icon: "fa-brands fa-figma", url: "https://drive.google.com/drive/folders/1s1ILOBYC7grOK_jFoOQn3IftHyEdid2b?usp=drive_link" }]
+            tech: ["Figma", "UI/UX Design", "SRS Documentation", "System Analysis"],
+            links: [
+                { label: "View prototype", icon: "fa-brands fa-figma", url: "https://drive.google.com/drive/folders/1s1ILOBYC7grOK_jFoOQn3IftHyEdid2b?usp=sharing" },
+                { label: "Read the SRS", icon: "fa-solid fa-file-lines", url: "https://drive.google.com/file/d/14fBK3hX5xsOXk0RPkLNEfJ7rbVTyRuHd/view?usp=sharing" }
+            ]
         },
         {
             id: "cookbook",
             title: "CookBook — Recipe Sharing Platform",
             category: "WEB APP",
+            course: "Web Programming Lab",
             shortLabel: "social",
             colour: "var(--accent-quality)",
             fileCount: "4 files",
             description:
-                "A web application where users upload, discover and interact with recipes through search and social engagement features.",
+                "A full-stack web application, currently in development, where users share, discover and interact with recipes through search and social engagement features.",
             highlights: [
-                "Recipe upload and management",
-                "Search and categorisation",
-                "Comment and like interactions",
-                "User authentication"
+                "User authentication and recipe uploads with image support",
+                "Categorisation, search and recipe discovery",
+                "Commenting and liking interactions",
+                "Responsive card-based UI prototyped in Figma"
             ],
-            tech: ["HTML", "CSS", "PHP", "MySQL"],
-            links: [{ label: "View prototype", icon: "fa-brands fa-figma", url: "https://drive.google.com/drive/folders/1cUC9-zdSnKVaKHSHWV2gNSMqxxBl5YE9?usp=drive_link" }]
+            tech: ["PHP", "MySQL", "HTML", "CSS", "Figma"],
+            links: [
+                { label: "View code", icon: "fa-brands fa-github", url: "https://github.com/MarjiaIslam/Online-Recipe-Sharing" },
+                { label: "View prototype", icon: "fa-brands fa-figma", url: "https://www.figma.com/proto/OTWCdNlbFpUHkXsiXmNUBp/Web-Project?node-id=127-10021&starting-point-node-id=107%3A438&t=2MZUwkFUpEdC2E9j-1" }
+            ]
         },
         {
             id: "inventory",
@@ -565,15 +577,15 @@
             colour: "var(--accent-code)",
             fileCount: "4 files",
             description:
-                "A CRUD-based web system for managing product inventory with a responsive UI and practical workflow management.",
+                "A small web application built to practise fundamental CRUD operations and responsive interface design for everyday product management.",
             highlights: [
-                "Add, update and delete products",
-                "View inventory in organised lists",
-                "Simple management interface",
-                "Course assignment project"
+                "Add new products to the inventory",
+                "View stock in either list or card format",
+                "Update existing product details",
+                "Delete items through a responsive interface"
             ],
             tech: ["PHP", "MySQL", "HTML", "CSS"],
-            links: [{ label: "View code", icon: "fa-brands fa-github", url: "https://github.com/MarjiaIslam/Inventory-Management-System" }]
+            links: [{ label: "View code", icon: "fa-brands fa-github", url: "https://github.com/MarjiaIslam/InventoryManagementSystem" }]
         },
         {
             id: "snake-game",
@@ -659,6 +671,13 @@
         $("#modal-preview-title").textContent = project.title;
         $("#modal-title").textContent = project.title;
         $("#modal-description").textContent = project.description;
+
+        const courseLine = $("#modal-course");
+        if (courseLine) {
+            courseLine.textContent = project.course ? "Course: " + project.course : "";
+            courseLine.hidden = !project.course;
+        }
+
         $("#modal-filecount").textContent = project.fileCount;
 
         $("#modal-highlights").innerHTML = project.highlights
